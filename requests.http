@@ -1,0 +1,41 @@
+### LocationController — получить все локации
+GET http://localhost:8080/api/locations
+
+### LocationController — Создать локацию
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "id": "2",
+  "name": "user11@mail.ru",
+  "address": "Ул. Пушкина, дом 0",
+  "capacity": 2000,
+  "description": "Малый зал, вредный админ"
+}
+
+### LocationController — Создать локацию
+POST http://localhost:8080/api/locations
+Content-Type: application/json
+
+{
+  "id": "25",
+  "name": "",
+  "address": "Ул. Пушкина, дом 0",
+  "capacity": 2000,
+  "description": "Малый зал, вредный админ"
+}
+
+### LocationController — Обновить локацию
+PUT http://localhost:8080/api/locations/1
+Content-Type: application/json
+
+{
+  "id": "26",
+  "name": "",
+  "address": "Ул. Пушкина, дом 0",
+  "capacity": 2000,
+  "description": "Малый зал, вредный админ"
+}
+
+### Удалить запись несуществующую
+DELETE http://localhost:8080/api/locations/999
